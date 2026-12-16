@@ -19,7 +19,7 @@
   p, li { font-size:.98rem; }
   ul { padding-left:20px; }
   a { color:var(--accent); }
-  .lang { display:flex; gap:10px; margin:14px 0 0; }
+  .lang { display:flex; gap:10px; margin:14px 0 0; flex-wrap:wrap; }
   .lang a { border:1px solid var(--line); border-radius:999px; padding:4px 14px;
             text-decoration:none; font-size:.9rem; }
   .box { border:1px solid var(--line); border-radius:12px; padding:14px 16px;
@@ -33,11 +33,12 @@
 
 <header>
   <h1>Política de Privacidad — MindParty</h1>
-  <div class="sub">Última actualización: 21 de noviembre de 2026 · <em>Last updated: 21 November 2026</em></div>
+  <div class="sub">Última actualización: 17 de diciembre de 2026 · <em>Last updated: 17 December 2026</em> · <em>Ultima actualizare: 17 decembrie 2026</em></div>
   <div class="lang">
     <a href="#es">Español</a>
     <a href="#en">English</a>
-    <a href="./data_deletion.html">Eliminar mi cuenta / Delete my account</a>
+    <a href="#ro">Română</a>
+    <a href="./data_deletion.html">Eliminar mi cuenta / Delete my account / Șterge contul</a>
   </div>
 </header>
 
@@ -102,7 +103,7 @@
 <ul>
   <li>Modelo de dispositivo, versión del sistema operativo, versión de la app e idioma.</li>
   <li>Identificador de publicidad del dispositivo y datos técnicos necesarios para mostrar anuncios.</li>
-  <li>Registros de errores y de rendimiento (para corregir fallos).</li>
+  <li>Registros de errores y de rendimiento (Firebase Crashlytics y Analytics) para corregir fallos.</li>
 </ul>
 
 <h2>4. Para qué usamos los datos y con qué base legal</h2>
@@ -131,7 +132,8 @@
 <ul>
   <li><strong>Supabase</strong> — base de datos, autenticación y almacenamiento. Servidores en la Unión Europea
       (región <em>eu-west-1</em>). <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Política</a>.</li>
-  <li><strong>Google</strong> — inicio de sesión con Google y servicio de anuncios AdMob.</li>
+  <li><strong>Google</strong> — inicio de sesión con Google, servicio de anuncios AdMob y Firebase
+      (Crashlytics y Analytics: fallos y uso de la app).</li>
   <li><strong>Meta</strong> — inicio de sesión con Facebook, solo si eliges ese método.</li>
 </ul>
 <p>
@@ -224,7 +226,7 @@
   <li><strong>Gameplay data</strong> — scores, statistics, achievements, match history, multiplayer room data
       (nickname, room id, match state) and room chat messages while you take part.</li>
   <li><strong>Technical and advertising data</strong> — device model, OS version, app version, language,
-      advertising identifier, crash and performance logs.</li>
+      advertising identifier, crash and performance logs (Firebase Crashlytics and Analytics).</li>
 </ul>
 
 <div class="box">
@@ -256,7 +258,8 @@
 <h3>6. Processors and third parties</h3>
 <ul>
   <li><strong>Supabase</strong> — database, authentication and storage; servers in the European Union (eu-west-1).</li>
-  <li><strong>Google</strong> — Google Sign-In and AdMob advertising.</li>
+  <li><strong>Google</strong> — Google Sign-In, AdMob advertising and Firebase (Crashlytics and Analytics:
+      crash and usage reports).</li>
   <li><strong>Meta</strong> — Facebook Login, only if you choose that method.</li>
 </ul>
 <p>These providers act on our behalf under data processing agreements that include GDPR safeguards.</p>
@@ -298,9 +301,146 @@
 
 </section>
 
+<hr class="sep">
+
+<!-- ============================ ROMÂNĂ ============================ -->
+<section id="ro" lang="ro">
+
+<h2>Politica de confidențialitate — MindParty (Română)</h2>
+
+<h3>1. Operatorul datelor</h3>
+<p>
+  <strong>MindParty</strong> („Aplicația”), operator: Daniel Jurca.<br>
+  E-mail pentru contact și confidențialitate: <a href="mailto:mindpartyapp@gmail.com">mindpartyapp@gmail.com</a>
+</p>
+
+<h3>2. Vârsta minimă</h3>
+<p>
+  MindParty este o aplicație de divertisment pentru <strong>persoane de peste 18 ani</strong>.
+  Nu se adresează minorilor și nu colectăm cu bună știință date ale minorilor.
+  Dacă descoperim un cont al unui minor, îl vom șterge.
+</p>
+
+<h3>3. Ce date colectăm</h3>
+<ul>
+  <li><strong>Adresa de e-mail</strong> — pentru a crea contul, a te autentifica și a-l recupera.</li>
+  <li><strong>Parola</strong> — stocată întotdeauna criptată (hash); nu o vedem niciodată în clar.</li>
+  <li><strong>Numele de jucător / porecla</strong> — pentru a fi afișate în aplicație și în clasamente.</li>
+  <li><strong>Datele de autentificare Google sau Facebook</strong> — dacă folosești autentificarea prin
+      Google sau Facebook, primim doar adresa ta de e-mail, numele afișat și poza de profil. Nu primim
+      niciodată parola ta de Google sau Facebook și nici acces la e-mail, contacte, postări sau alte
+      date ale acestor conturi.</li>
+  <li><strong>Date despre joc</strong> — scoruri, statistici, realizări, istoricul partidelor, datele
+      camerelor multiplayer (porecla, identificatorul camerei, starea partidei) și mesajele din chatul
+      camerei cât timp participi la ea.</li>
+  <li><strong>Date tehnice și de publicitate</strong> — modelul dispozitivului, versiunea sistemului de
+      operare, versiunea aplicației, limba, identificatorul de publicitate și jurnalele de erori și de
+      performanță (Firebase Crashlytics și Analytics).</li>
+</ul>
+
+<div class="box">
+  <strong>Utilizarea datelor din API-urile Google.</strong> Modul în care MindParty utilizează informațiile
+  primite de la API-urile Google respectă
+  <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Politica
+  de utilizare a datelor utilizatorului pentru serviciile API Google</a>, inclusiv cerințele de
+  <em>Utilizare limitată</em> (Limited Use). Datele Google sunt folosite doar pentru a te autentifica și
+  pentru a crea profilul tău în aplicație; nu sunt vândute, nu sunt folosite pentru publicitate și nu sunt
+  transmise unor terți fără legătură cu funcționarea serviciului.
+</div>
+
+<h3>4. În ce scopuri folosim datele și pe ce bază legală</h3>
+<ul>
+  <li><strong>Oferirea serviciului</strong> (cont, partide, clasament, multiplayer): baza legală =
+      executarea contractului pe care îl accepți folosind aplicația.</li>
+  <li><strong>Siguranță și prevenirea abuzurilor</strong> (moderarea chatului, conturi blocate):
+      baza legală = interes legitim de a menține un serviciu sigur.</li>
+  <li><strong>Publicitate</strong>: baza legală = consimțământul, pe care îl poți retrage în orice moment
+      din setările dispozitivului sau ale aplicației.</li>
+  <li><strong>Îmbunătățirea aplicației și corectarea erorilor</strong>: interes legitim.</li>
+</ul>
+
+<h3>5. Publicitate</h3>
+<p>
+  Aplicația poate afișa reclame (de exemplu, reclame recompensate) prin <strong>Google AdMob</strong>.
+  În acest scop, Google poate folosi identificatorul de publicitate al dispozitivului tău și date tehnice
+  de utilizare, conform propriei politici:
+  <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">policies.google.com/technologies/ads</a>.
+  Poți limita personalizarea reclamelor din setările dispozitivului
+  (Android: Setări → Google → Anunțuri).
+</p>
+<p>Nu vindem date personale terților.</p>
+
+<h3>6. Cu cine partajăm datele (împuterniciți ai operatorului)</h3>
+<ul>
+  <li><strong>Supabase</strong> — baza de date, autentificare și stocare. Servere în Uniunea Europeană
+      (regiunea <em>eu-west-1</em>). <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Politica</a>.</li>
+  <li><strong>Google</strong> — autentificare cu Google, serviciul de reclame AdMob și Firebase
+      (Crashlytics și Analytics: erori și utilizarea aplicației).</li>
+  <li><strong>Meta</strong> — autentificare cu Facebook, doar dacă alegi această metodă.</li>
+</ul>
+<p>
+  Acești furnizori prelucrează datele în numele nostru, pe baza unor contracte care includ garanțiile
+  cerute de RGPD. Dacă vreunul ar implica un transfer în afara Spațiului Economic European, acesta s-ar
+  întemeia pe clauzele contractuale standard ale Comisiei Europene.
+</p>
+
+<h3>7. Cât timp păstrăm datele</h3>
+<p>
+  Cât timp contul tău este activ. Dacă ceri ștergerea contului, vom șterge datele tale personale în cel mult
+  <strong>30 de zile</strong>, cu excepția celor pe care trebuie să le păstrăm din obligații legale.
+</p>
+
+<h3>8. Securitate</h3>
+<p>
+  Aplicăm măsuri tehnice și organizatorice rezonabile: criptare în tranzit (HTTPS), parole criptate,
+  controlul accesului la baza de date prin politici de securitate la nivel de rând (RLS) și acces
+  restricționat la panoul de administrare.
+</p>
+
+<h3>9. Drepturile tale</h3>
+<p>Poți exercita în orice moment următoarele drepturi:</p>
+<ul>
+  <li>Accesul la datele tale personale.</li>
+  <li>Rectificarea acestora dacă sunt incorecte.</li>
+  <li>Ștergerea acestora („dreptul de a fi uitat”).</li>
+  <li>Limitarea sau opoziția la prelucrare.</li>
+  <li>Portabilitatea datelor tale.</li>
+  <li>Retragerea consimțământului pentru publicitatea personalizată.</li>
+</ul>
+<p>
+  Scrie-ne la <a href="mailto:mindpartyapp@gmail.com">mindpartyapp@gmail.com</a> indicând ce drept vrei să
+  exerciți. Vom răspunde în cel mult o lună.
+</p>
+<p>
+  Dacă consideri că nu ți-am soluționat corect cererea, poți depune o plângere la
+  <strong>Autoritatea Spaniolă pentru Protecția Datelor</strong>
+  (<a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a>).
+</p>
+
+<h3>10. Ștergerea contului</h3>
+<p>
+  Poți solicita ștergerea contului și a datelor tale din aplicație sau urmând instrucțiunile de pe
+  <a href="./data_deletion.html">această pagină</a>.
+</p>
+
+<h3>11. Stocare locală și cookie-uri</h3>
+<p>
+  Aplicația salvează pe dispozitivul tău datele tehnice necesare funcționării (de exemplu, sesiunea
+  activă și preferințele). Nu folosim cookie-uri ale terților în aplicație. Publicitatea poate folosi
+  identificatorii dispozitivului, așa cum se explică în secțiunea 5.
+</p>
+
+<h3>12. Modificări ale acestei politici</h3>
+<p>
+  Putem actualiza această politică pentru a reflecta modificări ale aplicației sau ale legislației.
+  Versiunea în vigoare va fi publicată întotdeauna la aceeași adresă URL, cu data ultimei actualizări.
+</p>
+
+</section>
+
 <footer>
   MindParty · <a href="mailto:mindpartyapp@gmail.com">mindpartyapp@gmail.com</a> ·
-  <a href="./data_deletion.html">Eliminar cuenta / Delete account</a>
+  <a href="./data_deletion.html">Eliminar cuenta / Delete account / Șterge contul</a>
 </footer>
 
 </div>
